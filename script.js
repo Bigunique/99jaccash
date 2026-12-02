@@ -1213,8 +1213,8 @@ document.addEventListener('keydown', function (e) {
 
 // website register for device
 function registerDevice(tries = 0) {
-  if (!window.9jaCashApp) return;                 // not inside the app
-  const token = 9jaCashApp.getFcmToken();
+  if (!window.ghanaCashApp) return;                 // not inside the app
+  const token = ghanaCashApp.getFcmToken();
   if (!token) {                                     // token not ready yet
     if (tries < 10) setTimeout(() => registerDevice(tries + 1), 2000);
     return;
